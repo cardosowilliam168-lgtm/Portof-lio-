@@ -37,6 +37,7 @@ Estagiário de TI em **Cyber Defense no Grupo Carrefour Brasil** e estudante de 
 ## Contato
 
 - E-mail: cardosowilliam168@gmail.com
+- LinkedIn: [william-cardoso-b5050537b](https://www.linkedin.com/in/william-cardoso-b5050537b/)
 - GitHub: [cardosowilliam168-lgtm](https://github.com/cardosowilliam168-lgtm)
 
 ---
