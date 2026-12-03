@@ -1,32 +1,44 @@
 # William Cardoso | Portfólio
 
- Estudante de Sistemas de Informação na FIAP (2025 a 2029) e estagiário de TI em Cyber Defense no Grupo Carrefour Brasil. Trabalho com    automação, integração de sistemas e programação, e tenho interesse em inteligência artificial.
+Estagiário de TI em **Cyber Defense no Grupo Carrefour Brasil** e estudante de **Sistemas de Informação na FIAP** (2025 a 2029). Trabalho com automação, integração de sistemas e IA aplicada a processos de segurança.
 
-Inglês nível C2 (EF SET, 78/100) e dupla cidadania, portuguesa e britânica.
+**Site:** https://cardosowilliam168-lgtm.github.io/portfolio/ (português e inglês)
+**PDF:** [Portfolio_William_Cardoso.pdf](Portfolio_William_Cardoso.pdf)
 
-## Portfólio completo
+## Experiência
 
-O arquivo [Portfólio_William_Cardoso.pdf](Portfólio_William_Cardoso.pdf) reúne os projetos acadêmicos e a experiência profissional.
+**Grupo Carrefour Brasil**, Estagiário de TI em Cyber Defense (set 2026 até hoje)
 
-## Projetos em destaque
+- **Liberação automática de dispositivos USB:** fluxo e integrações por API entre Jira, CrowdStrike e Cloud Run (GCP).
+- **Liberação de URLs com análise por IA:** pré-aprovação e aprovação no Jira, com validação automática da URL (IA e VirusTotal) antes da decisão do analista. Netskope, Cloud Run e Active Directory.
+- **Canal de Abuso:** MVP em Python e Cloud Run que trata os e-mails da caixa abuse@ para proteger as marcas do grupo.
 
-**Experiência no Grupo Carrefour (Cyber Defense)**
-- Automação de liberação de dispositivos USB, integrando Jira e CrowdStrike.
-- Automação do fluxo de liberação de URL no Netskope, com Cloud Run (GCP) e Jira.
-- Canal de Abuso (abuse@): protótipo para proteger as marcas do Grupo, com regras de negócio, segurança e testes em Python.
+**Pingo Doce** (Portugal), operação de loja e atendimento ao público.
 
-**Projetos acadêmicos (FIAP)**
-- [UBS Fácil](https://github.com/cardosowilliam168-lgtm/UbsFacilGs): solução para filas e agendamento em Unidades Básicas de Saúde (ODS 3).
-- Sentinela (Challenge Motiva): solução com IA para detectar veículos parados em rodovias e acionar guincho ou ambulância.
-- [Projeto de POO em Java: plataforma de cursos](https://github.com/cardosowilliam168-lgtm/cp01-Rm567157)
-- [Projeto de POO em Java: clínica veterinária](https://github.com/cardosowilliam168-lgtm/cp02-Rm567157)
-- Estruturas de dados em C: pilhas, filas e listas encadeadas.
+## Projetos
 
-## Tecnologias
+| Projeto | O que é | Stack |
+|---|---|---|
+| [UBS Fácil](https://github.com/cardosowilliam168-lgtm/UbsFacilGs) | Agendamento digital e fila virtual para UBS, com MVP, testes automatizados e BPMN | Python, Flask, SQLite, GitHub Actions |
+| Sentinela | IA em câmeras de rodovias para detectar veículos parados e acionar guincho ou ambulância (Challenge Motiva) | IA, dashboard |
+| [Plataforma de cursos](https://github.com/cardosowilliam168-lgtm/cp01-Rm567157) | Modelagem orientada a objetos | Java |
+| [Clínica veterinária](https://github.com/cardosowilliam168-lgtm/cp02-Rm567157) | Modelagem orientada a objetos | Java |
+| [Academia](https://github.com/cardosowilliam168-lgtm/CP01-OOP-RM567157) | Modelagem orientada a objetos | Java |
+| Estruturas de dados em C | Pilhas, filas e listas encadeadas com alocação dinâmica | C |
 
-Java, Python, C, JavaScript, SQL, HTML, CSS, Git e GitHub, Jira, APIs, Cloud Run e Cloud Function (GCP).
+## Competências
+
+- **Linguagens:** Python, Java, C, JavaScript, SQL, HTML, CSS
+- **Automação e nuvem:** Cloud Run e Cloud Functions (GCP), APIs REST, webhooks, Flask
+- **Segurança:** CrowdStrike, Netskope, VirusTotal, Active Directory
+- **Ferramentas:** Git, GitHub Actions, Jira, VS Code, IntelliJ, Oracle SQL, Bizagi
+- **Idiomas:** português (nativo), inglês C2 (EF SET 78/100)
 
 ## Contato
 
 - E-mail: cardosowilliam168@gmail.com
 - GitHub: [cardosowilliam168-lgtm](https://github.com/cardosowilliam168-lgtm)
+
+---
+
+O site é uma página estática (`index.html`) publicada pelo GitHub Pages a partir da branch `main`.

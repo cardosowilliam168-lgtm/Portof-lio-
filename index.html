@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>William Cardoso | Portfólio</title>
+<meta name="description" content="William Cardoso: estagiário de TI em Cyber Defense no Grupo Carrefour Brasil e estudante de Sistemas de Informação na FIAP. Automação, integração de sistemas e IA aplicada à segurança.">
+<meta property="og:title" content="William Cardoso | Portfólio">
+<meta property="og:description" content="Automação, integração de sistemas e IA aplicada à segurança. Estagiário de TI em Cyber Defense no Grupo Carrefour Brasil.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1E44A6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231E44A6'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='14' fill='%23F3F5F8'%3EWC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --porcelain: #F3F5F8;
+    --paper: #FFFFFF;
+    --ink: #121A2E;
+    --slate: #556079;
+    --rule: #D5DBE5;
+    --cobalt: #1E44A6;
+    --cobalt-deep: #15327D;
+    --cobalt-tint: #E3E9F7;
+    --amber: #B87A00;
+    --amber-tint: #FBF1DC;
+    --max: 1120px;
+    --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  body {
+    margin: 0;
+    background: var(--porcelain);
+    color: var(--ink);
+    font-family: var(--font);
+    font-size: 17px;
+    line-height: 1.6;
+    font-variation-settings: "wdth" 100;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--cobalt); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  a:hover { color: var(--cobalt-deep); text-decoration-thickness: 2px; }
+  :focus-visible { outline: 3px solid var(--cobalt); outline-offset: 3px; border-radius: 4px; }
+
+  .skip { position: absolute; left: -9999px; top: 8px; background: var(--ink); color: #fff; padding: 8px 14px; border-radius: 6px; z-index: 10; }
+  .skip:focus { left: 16px; }
+
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 28px; }
+
+  /* Header */
+  header.site {
+    position: sticky; top: 0; z-index: 5;
+    background: rgba(243, 245, 248, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--rule);
+  }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 64px; }
+  .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 700; font-variation-settings: "wdth" 112; }
+  .brand:hover { color: var(--ink); }
+  .mono { width: 30px; height: 30px; border-radius: 6px; background: var(--cobalt); color: var(--porcelain); display: grid; place-items: center; font-size: 13px; font-weight: 800; letter-spacing: .02em; }
+  nav.links { display: flex; gap: 26px; }
+  nav.links a { color: var(--ink); text-decoration: none; font-size: 15px; }
+  nav.links a:hover { color: var(--cobalt); }
+  .lang { display: flex; border: 1px solid var(--rule); border-radius: 999px; padding: 3px; background: var(--paper); }
+  .lang button {
+    font: inherit; font-size: 13px; font-weight: 600; border: 0; background: transparent; color: var(--slate);
+    padding: 4px 11px; border-radius: 999px; cursor: pointer;
+  }
+  .lang button[aria-pressed="true"] { background: var(--ink); color: var(--porcelain); }
+
+  /* Hero */
+  .hero { padding: 88px 0 96px; }
+  .hero-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 72px; align-items: start; }
+  .name {
+    margin: 0;
+    font-size: clamp(56px, 9vw, 112px);
+    line-height: .92;
+    font-weight: 800;
+    font-variation-settings: "wdth" 125;
+    letter-spacing: -0.015em;
+  }
+  .name span { display: block; }
+  .role { margin: 28px 0 0; font-size: 20px; line-height: 1.45; font-weight: 600; max-width: 34ch; font-variation-settings: "wdth" 106; }
+  .lead { margin: 18px 0 0; color: var(--slate); max-width: 52ch; font-size: 18px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 8px;
+    font-weight: 600; font-size: 15px; text-decoration: none; border: 1.5px solid var(--ink); color: var(--ink); background: transparent;
+  }
+  .btn:hover { background: var(--paper); color: var(--ink); text-decoration: none; }
+  .btn.primary { background: var(--cobalt); border-color: var(--cobalt); color: #fff; }
+  .btn.primary:hover { background: var(--cobalt-deep); border-color: var(--cobalt-deep); color: #fff; }
+
+  /* Pipeline: the one memorable element */
+  .flow {
+    background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; padding: 26px 26px 20px;
+    box-shadow: 0 1px 0 var(--rule);
+  }
+  .flow-title { margin: 0 0 18px; font-size: 14px; font-weight: 600; color: var(--slate); }
+  .flow ol { list-style: none; margin: 0; padding: 0; }
+  .step { position: relative; display: grid; grid-template-columns: 34px 1fr; gap: 14px; padding-bottom: 22px; }
+  .step:last-child { padding-bottom: 0; }
+  .step::before {
+    content: ""; position: absolute; left: 16px; top: 34px; bottom: 0; width: 2px; background: var(--rule);
+  }
+  .step:last-child::before { display: none; }
+  .dot {
+    width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center;
+    font-size: 14px; font-weight: 700; border: 2px solid var(--rule); background: var(--paper); color: var(--slate);
+    transition: background .35s ease, border-color .35s ease, color .35s ease;
+  }
+  .step h3 { margin: 4px 0 2px; font-size: 16px; font-weight: 700; line-height: 1.3; }
+  .step p { margin: 0; font-size: 14.5px; color: var(--slate); line-height: 1.45; }
+  .step .state {
+    display: inline-block; margin-left: 8px; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px;
+    vertical-align: 2px; opacity: 0; transition: opacity .3s ease;
+  }
+  .step.active .dot { border-color: var(--amber); background: var(--amber-tint); color: var(--amber); }
+  .step.active .state { opacity: 1; background: var(--amber-tint); color: var(--amber); }
+  .step.done .dot { border-color: var(--cobalt); background: var(--cobalt); color: #fff; }
+  .step.done::before { background: var(--cobalt); }
+  .step.done .state { opacity: 1; background: var(--cobalt-tint); color: var(--cobalt); }
+  .flow figcaption { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--rule); font-size: 13.5px; color: var(--slate); }
+
+  /* Sections */
+  section.block { padding: 88px 0; border-top: 1px solid var(--rule); }
+  section.block h2 {
+    margin: 0 0 40px; font-size: clamp(30px, 4vw, 42px); line-height: 1.1; font-weight: 750;
+    font-variation-settings: "wdth" 118; letter-spacing: -0.01em;
+  }
+  .two { display: grid; grid-template-columns: 1fr 1.6fr; gap: 64px; }
+
+  /* About */
+  .about p { margin: 0 0 16px; max-width: 62ch; font-size: 18px; }
+  .facts { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+  .facts li { padding: 14px 0; border-bottom: 1px solid var(--rule); font-size: 16px; }
+  .facts strong { display: block; font-weight: 700; }
+  .facts span { color: var(--slate); font-size: 15px; }
+
+  /* Experience */
+  .job { display: grid; grid-template-columns: 1fr 2.2fr; gap: 56px; }
+  .job + .job { margin-top: 64px; padding-top: 48px; border-top: 1px dashed var(--rule); }
+  .job-head { position: sticky; top: 96px; align-self: start; }
+  .job-head h3 { margin: 0; font-size: 22px; line-height: 1.25; font-variation-settings: "wdth" 112; }
+  .job-head .pos { margin: 6px 0 0; font-weight: 600; }
+  .job-head .when { margin: 4px 0 0; color: var(--slate); font-size: 15px; }
+  .job-body > p { margin: 0 0 28px; max-width: 62ch; }
+  .work { padding: 22px 0; border-top: 1px solid var(--rule); }
+  .work:first-of-type { border-top: 0; padding-top: 0; }
+  .work h4 { margin: 0; font-size: 18px; line-height: 1.35; }
+  .stack { margin: 4px 0 10px; font-size: 14.5px; color: var(--cobalt); font-weight: 600; }
+  .work ul { margin: 0; padding-left: 20px; max-width: 64ch; }
+  .work li { margin: 4px 0; }
+
+  /* Projects */
+  .feature { display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: center; background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; padding: 28px; }
+  .feature img { width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--rule); display: block; background: var(--porcelain); }
+  .feature h3 { margin: 0; font-size: 28px; line-height: 1.15; font-variation-settings: "wdth" 118; }
+  .feature .ctx { margin: 6px 0 14px; color: var(--slate); font-size: 15px; }
+  .feature p { margin: 0 0 14px; }
+  .feature ul { margin: 0 0 18px; padding-left: 20px; }
+  .plist { display: grid; grid-template-columns: 1fr 1fr; gap: 0 56px; margin-top: 40px; }
+  .proj { padding: 22px 0; border-top: 1px solid var(--rule); }
+  .proj h3 { margin: 0; font-size: 18px; line-height: 1.35; }
+  .proj .ctx { margin: 2px 0 8px; color: var(--slate); font-size: 14.5px; }
+  .proj p { margin: 0; }
+  .proj .more { display: inline-block; margin-top: 8px; font-weight: 600; font-size: 15px; }
+
+  /* Skills */
+  .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px 48px; margin: 0; }
+  .skills div { border-top: 2px solid var(--ink); padding-top: 12px; }
+  .skills dt { font-weight: 700; margin-bottom: 6px; }
+  .skills dd { margin: 0; color: var(--slate); }
+
+  /* Education */
+  .edu { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+  .edu h3 { margin: 0 0 4px; font-size: 20px; font-variation-settings: "wdth" 112; }
+  .edu .ctx { margin: 0 0 12px; color: var(--slate); }
+  .edu ul { list-style: none; padding: 0; margin: 0; }
+  .edu li { padding: 12px 0; border-top: 1px solid var(--rule); }
+  .edu li span { display: block; color: var(--slate); font-size: 15px; }
+
+  /* Contact */
+  .contact { padding: 96px 0 72px; border-top: 1px solid var(--rule); }
+  .contact h2 { margin: 0 0 12px; font-size: clamp(30px, 4vw, 42px); font-weight: 750; font-variation-settings: "wdth" 118; }
+  .contact p { margin: 0 0 22px; color: var(--slate); max-width: 52ch; }
+  .mail {
+    display: inline-block; font-size: clamp(24px, 4.2vw, 46px); font-weight: 750; font-variation-settings: "wdth" 112;
+    color: var(--ink); text-decoration: none; border-bottom: 3px solid var(--cobalt); line-height: 1.2; word-break: break-word;
+  }
+  .mail:hover { color: var(--cobalt); text-decoration: none; }
+  .contact-links { display: flex; flex-wrap: wrap; gap: 28px; margin-top: 30px; font-weight: 600; }
+  footer { padding: 28px 0 40px; color: var(--slate); font-size: 14px; border-top: 1px solid var(--rule); }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    nav.links { display: none; }
+    .hero { padding: 56px 0 64px; }
+    .hero-grid, .two, .job, .feature, .plist, .edu { grid-template-columns: 1fr; gap: 40px; }
+    .plist { gap: 0; }
+    .two, .job { gap: 16px; }
+    .job-head { position: static; }
+    .skills { grid-template-columns: 1fr 1fr; }
+    section.block { padding: 64px 0; }
+  }
+  @media (max-width: 560px) {
+    .wrap { padding: 0 20px; }
+    body { font-size: 16px; }
+    .skills { grid-template-columns: 1fr; }
+    .feature { padding: 18px; }
+    .brand .full { display: none; }
+  }
+  @media print {
+    header.site, .lang, .actions { display: none; }
+    section.block, .contact { page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo" data-en="Skip to content">Pular para o conteúdo</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#topo" aria-label="William Cardoso">
+      <span class="mono" aria-hidden="true">WC</span>
+      <span class="full">William Cardoso</span>
+    </a>
+    <nav class="links" aria-label="Seções">
+      <a href="#experiencia" data-en="Experience">Experiência</a>
+      <a href="#projetos" data-en="Projects">Projetos</a>
+      <a href="#formacao" data-en="Education">Formação</a>
+      <a href="#contato" data-en="Contact">Contato</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="hero" id="topo">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 class="name"><span>William</span><span>Cardoso</span></h1>
+        <p class="role" data-en="IT intern in Cyber Defense at Grupo Carrefour Brasil and Information Systems student at FIAP.">Estagiário de TI em Cyber Defense no Grupo Carrefour Brasil e estudante de Sistemas de Informação na FIAP.</p>
+        <p class="lead" data-en="I design and build automations that take manual work off a security team: tickets that turn into automatic releases, URLs checked by AI before approval, and an MVP to protect the group's brands.">Desenho e desenvolvo automações que tiram trabalho manual de um time de segurança: chamados que viram liberações automáticas, URLs analisadas por IA antes da aprovação e um MVP para proteger as marcas do grupo.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projetos" data-en="See projects">Ver projetos</a>
+          <a class="btn" href="Portfolio_William_Cardoso.pdf" data-en="Download PDF portfolio">Baixar portfólio em PDF</a>
+          <a class="btn" href="mailto:cardosowilliam168@gmail.com" data-en="Email me">Enviar e-mail</a>
+        </div>
+      </div>
+
+      <figure class="flow" aria-labelledby="flow-cap" style="margin:0">
+        <p class="flow-title" data-en="A real automation, step by step">Uma automação real, passo a passo</p>
+        <ol id="pipeline">
+          <li class="step">
+            <span class="dot" aria-hidden="true">1</span>
+            <div>
+              <h3><span data-en="Ticket opened">Chamado aberto</span><span class="state" data-en="received">recebido</span></h3>
+              <p data-en="The user enters the hostname and the USB device category in Jira.">O usuário informa no Jira o hostname e a categoria do dispositivo USB.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="dot" aria-hidden="true">2</span>
+            <div>
+              <h3><span data-en="Analyst review">Análise do analista</span><span class="state" data-en="checked">conferido</span></h3>
+              <p data-en="Checks the director's sign-off and confirms the category.">Confere o “de acordo” do diretor e confirma a categoria.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="dot" aria-hidden="true">3</span>
+            <div>
+              <h3><span data-en="Team approval">Aprovação do time</span><span class="state" data-en="approved">aprovado</span></h3>
+              <p data-en="Approvers sign off inside the ticket.">Os aprovadores liberam dentro do próprio chamado.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="dot" aria-hidden="true">4</span>
+            <div>
+              <h3><span data-en="Automatic release">Liberação automática</span><span class="state" data-en="released">liberado</span></h3>
+              <p data-en="A Cloud Run service calls the CrowdStrike API and closes the loop.">Um serviço em Cloud Run chama a API do CrowdStrike e fecha o ciclo.</p>
+            </div>
+          </li>
+        </ol>
+        <figcaption id="flow-cap" data-en="The USB device release flow I designed at Carrefour.">Fluxo de liberação de dispositivos USB que desenhei no Carrefour.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="sobre" aria-labelledby="h-sobre">
+    <div class="wrap two">
+      <h2 id="h-sobre" data-en="About">Sobre</h2>
+      <div class="about">
+        <p data-en="I was born in London, grew up in Portugal and now live in São Paulo, where I study Information Systems at FIAP. My first job was in store operations at Pingo Doce, a supermarket chain in Portugal.">Nasci em Londres, cresci em Portugal e hoje moro em São Paulo, onde curso Sistemas de Informação na FIAP. Meu primeiro trabalho foi na operação do Pingo Doce, rede de supermercados em Portugal.</p>
+        <p data-en="Today I'm part of the Cyber Defense team at Grupo Carrefour Brasil, working on automation, systems integration and AI applied to security processes. I learn fast, like real problems and measure my work by what it changes for the team.">Hoje faço parte do time de Cyber Defense do Grupo Carrefour Brasil, onde trabalho com automação, integração de sistemas e IA aplicada a processos de segurança. Aprendo rápido, gosto de problema real e meço meu trabalho pelo que ele muda para o time.</p>
+        <ul class="facts">
+          <li><strong data-en="Fluent English (C2)">Inglês fluente (C2)</strong><span data-en="EF SET certificate, 78/100">Certificado EF SET, 78/100</span></li>
+          <li><strong data-en="Portuguese and British citizen">Cidadania portuguesa e britânica</strong><span data-en="Lived in the UK, Portugal and Brazil">Já morei no Reino Unido, em Portugal e no Brasil</span></li>
+          <li><strong data-en="Talentos do Futuro program">Programa Talentos do Futuro</strong><span data-en="Development program for interns at Carrefour">Programa de desenvolvimento de estagiários do Carrefour</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="experiencia" aria-labelledby="h-exp">
+    <div class="wrap">
+      <h2 id="h-exp" data-en="Experience">Experiência</h2>
+
+      <div class="job">
+        <div class="job-head">
+          <h3>Grupo Carrefour Brasil</h3>
+          <p class="pos" data-en="IT Intern, Cyber Defense">Estagiário de TI, Cyber Defense</p>
+          <p class="when" data-en="Sep 2026 to present, São Paulo">Set 2026 até hoje, São Paulo</p>
+        </div>
+        <div class="job-body">
+          <p data-en="I work on automation projects that cut manual work from support tickets and strengthen the group's security.">Participo de projetos de automação que reduzem trabalho manual nos chamados de suporte e fortalecem a segurança do grupo.</p>
+
+          <div class="work">
+            <h4 data-en="Automatic release of USB devices">Liberação automática de dispositivos USB</h4>
+            <p class="stack">Jira, CrowdStrike, Cloud Run (GCP), APIs</p>
+            <ul>
+              <li data-en="Designed the automation flow and the API integrations.">Desenhei o fluxo da automação e a integração por APIs.</li>
+              <li data-en="Defined the approval steps inside the ticket before the automatic release.">Defini as etapas de aprovação no chamado antes da liberação automática.</li>
+              <li data-en="Adjusted the ticket form with the team, within Jira's limits.">Ajustei o formulário do chamado com o time, respeitando os limites do Jira.</li>
+            </ul>
+          </div>
+
+          <div class="work">
+            <h4 data-en="URL release with AI analysis">Liberação de URLs com análise por IA</h4>
+            <p class="stack">Netskope, Jira, Cloud Run, Active Directory, VirusTotal, IA</p>
+            <ul>
+              <li data-en="Split the process into pre-approval and approval, each with its own code and its own Jira screen.">Dividimos o processo em pré-aprovação e aprovação, cada etapa com seu código e sua tela no Jira.</li>
+              <li data-en="Designed the automatic URL check, with AI and VirusTotal, before the analyst's final decision.">Desenhei a validação automática da URL, com IA e VirusTotal, antes da decisão final do analista.</li>
+              <li data-en="Mapped business rules and error scenarios, such as users missing from Active Directory.">Mapeei regras de negócio e cenários de erro, como usuário inexistente no Active Directory.</li>
+            </ul>
+          </div>
+
+          <div class="work">
+            <h4 data-en="Abuse channel (brand protection)">Canal de Abuso (proteção de marca)</h4>
+            <p class="stack">Python, Cloud Run, webhooks</p>
+            <ul>
+              <li data-en="MVP that handles reports sent to the abuse@ mailbox to protect the Carrefour, Atacadão and Sam's Club brands.">MVP que trata os e-mails da caixa abuse@ para proteger as marcas Carrefour, Atacadão e Sam's Club.</li>
+              <li data-en="I'm building the Cloud Run automation from the rules designed with the team.">Desenvolvo a automação em Cloud Run a partir das regras desenhadas com o time.</li>
+              <li data-en="Prototype to be presented to the leadership.">Protótipo que será apresentado à diretoria.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <h3>Pingo Doce</h3>
+          <p class="pos" data-en="Store operations">Operação de loja</p>
+          <p class="when">Portugal</p>
+        </div>
+        <div class="job-body">
+          <p data-en="Customer service and day-to-day store operations at one of Portugal's largest supermarket chains. This is where I learned teamwork, clear communication and how retail operations work on the ground.">Atendimento ao público e rotina operacional em uma das maiores redes de supermercados de Portugal. Foi onde aprendi trabalho em equipe, comunicação e como a operação de varejo funciona na prática.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="projetos" aria-labelledby="h-proj">
+    <div class="wrap">
+      <h2 id="h-proj" data-en="Projects">Projetos</h2>
+
+      <article class="feature">
+        <img src="assets/ubs-facil-app.jpg" width="1200" height="779" loading="lazy"
+             alt="Telas do UBS Fácil: início, comprovante com QR Code e fila virtual"
+             data-en-alt="UBS Fácil screens: home, booking receipt with QR Code and virtual queue">
+        <div>
+          <h3>UBS Fácil</h3>
+          <p class="ctx" data-en="FIAP Global Solution 2026.2, CitizenTech challenge">Global Solution 2026.2 da FIAP, desafio CitizenTech</p>
+          <p data-en="Online booking and a virtual queue for public health clinics (UBS), so nobody has to line up before dawn for an appointment.">Agendamento digital e fila virtual para Unidades Básicas de Saúde, para ninguém precisar chegar de madrugada para conseguir uma consulta.</p>
+          <ul>
+            <li data-en="Working MVP in Flask and SQLite, with QR Code receipts, a virtual queue and a front-desk dashboard.">MVP funcional em Flask e SQLite, com comprovante em QR Code, fila virtual e painel da recepção.</li>
+            <li data-en="10 automated tests running on GitHub Actions.">10 testes automatizados rodando no GitHub Actions.</li>
+            <li data-en="BPMN process models, prototype, storyboard and Scrum backlog.">Modelagem BPMN, protótipo, storyboard e backlog com Scrum.</li>
+          </ul>
+          <a class="btn" href="https://github.com/cardosowilliam168-lgtm/UbsFacilGs" data-en="View repository">Ver repositório</a>
+        </div>
+      </article>
+
+      <div class="plist">
+        <div class="proj">
+          <h3>Sentinela</h3>
+          <p class="ctx" data-en="Challenge Motiva, FIAP and Motiva Rodovias">Challenge Motiva, FIAP e Motiva Rodovias</p>
+          <p data-en="AI on highway cameras to spot stopped vehicles and dispatch a tow truck or, after an accident, an ambulance. Includes a dashboard with incidents, dispatches and traffic data.">IA nas câmeras das rodovias para identificar veículos parados e acionar guincho ou, em caso de acidente, ambulância. Inclui um dashboard com ocorrências, acionamentos e trânsito.</p>
+        </div>
+        <div class="proj">
+          <h3 data-en="Remote machine monitoring">Monitoramento de máquinas remotas</h3>
+          <p class="ctx" data-en="High Performance Code, Java">Códigos de Alta Performance, Java</p>
+          <p data-en="Simulation of remote machine monitoring using linked queues, built in a pair.">Simulação de monitoramento de máquinas remotas usando filas encadeadas, feita em dupla.</p>
+        </div>
+        <div class="proj">
+          <h3 data-en="Object-oriented modeling in Java">Modelagem orientada a objetos em Java</h3>
+          <p class="ctx" data-en="Object-Oriented Programming, FIAP">Programação Orientada a Objetos, FIAP</p>
+          <p data-en="Three domain models with classes, composition and collections: an online course platform, a veterinary clinic and a gym.">Três modelos de domínio com classes, composição e coleções: plataforma de cursos, clínica veterinária e academia.</p>
+          <a class="more" href="https://github.com/cardosowilliam168-lgtm/cp01-Rm567157" data-en="Courses">Cursos</a>,
+          <a class="more" href="https://github.com/cardosowilliam168-lgtm/cp02-Rm567157" data-en="Vet clinic">Clínica veterinária</a>,
+          <a class="more" href="https://github.com/cardosowilliam168-lgtm/CP01-OOP-RM567157" data-en="Gym">Academia</a>
+        </div>
+        <div class="proj">
+          <h3 data-en="Data structures in C">Estruturas de dados em C</h3>
+          <p class="ctx" data-en="High Performance Code, FIAP">Códigos de Alta Performance, FIAP</p>
+          <p data-en="Dynamic arrays, stacks, queues and linked lists with dynamic memory allocation and algorithm efficiency analysis.">Vetores dinâmicos, pilhas, filas e listas encadeadas, com alocação dinâmica de memória e análise de eficiência de algoritmos.</p>
+        </div>
+        <div class="proj">
+          <h3>Cena</h3>
+          <p class="ctx" data-en="Project Management, FIAP">Gerenciamento de Projetos, FIAP</p>
+          <p data-en="Streaming platform for independent and local artists, planned as a startup project in a group of five.">Plataforma de streaming para artistas independentes e locais, planejada como projeto de startup em um grupo de cinco pessoas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="competencias" aria-labelledby="h-skills">
+    <div class="wrap">
+      <h2 id="h-skills" data-en="Skills">Competências</h2>
+      <dl class="skills">
+        <div><dt data-en="Languages">Linguagens</dt><dd>Python, Java, C, JavaScript, SQL, HTML, CSS</dd></div>
+        <div><dt data-en="Automation and cloud">Automação e nuvem</dt><dd data-en="Cloud Run and Cloud Functions (GCP), REST APIs, webhooks, Flask">Cloud Run e Cloud Functions (GCP), APIs REST, webhooks, Flask</dd></div>
+        <div><dt data-en="Security">Segurança</dt><dd>CrowdStrike, Netskope, VirusTotal, Active Directory</dd></div>
+        <div><dt data-en="Applied AI">IA aplicada</dt><dd data-en="LLMs for automatic validation in workflows and to speed up development and learning">LLMs para validação automática em fluxos e para acelerar desenvolvimento e estudo</dd></div>
+        <div><dt data-en="Tools">Ferramentas</dt><dd>Git, GitHub Actions, Jira, VS Code, IntelliJ, Oracle SQL, Bizagi, Cisco Packet Tracer</dd></div>
+        <div><dt data-en="Languages spoken">Idiomas</dt><dd data-en="Portuguese (native), English (C2)">Português (nativo), inglês (C2)</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="block" id="formacao" aria-labelledby="h-edu">
+    <div class="wrap">
+      <h2 id="h-edu" data-en="Education">Formação</h2>
+      <div class="edu">
+        <div>
+          <h3 data-en="BSc in Information Systems">Bacharelado em Sistemas de Informação</h3>
+          <p class="ctx" data-en="FIAP, São Paulo. Aug 2025 to Jun 2029 (expected)">FIAP, São Paulo. Ago 2025 a jun 2029 (previsão)</p>
+          <ul>
+            <li data-en="Object-Oriented Programming and Java Web">Programação Orientada a Objetos e Java Web</li>
+            <li data-en="High Performance Code (data structures in C)">Códigos de Alta Performance (estruturas de dados em C)</li>
+            <li data-en="Database Projects, Networking and Security, Statistics">Projetos de Banco de Dados, Redes e Segurança, Estatística</li>
+            <li data-en="Merit scholarship for academic performance">Bolsa por desempenho acadêmico</li>
+          </ul>
+        </div>
+        <div>
+          <h3 data-en="Certificates">Certificados</h3>
+          <p class="ctx">&nbsp;</p>
+          <ul>
+            <li>EF SET English Certificate<span data-en="C2 Proficient, 78/100. Nov 2026">C2 Proficient, 78/100. Nov 2026</span></li>
+            <li data-en="Responsible Artificial Intelligence&lt;span&gt;FIAP Nano Course, 80h. Sep 2025&lt;/span&gt;">Inteligência Artificial Responsável<span>FIAP Nano Course, 80h. Set 2025</span></li>
+            <li data-en="Social Education and Sustainability&lt;span&gt;FIAP Nano Course, 80h. Sep 2025&lt;/span&gt;">Formação Social e Sustentabilidade<span>FIAP Nano Course, 80h. Set 2025</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contato" aria-labelledby="h-contact">
+    <div class="wrap">
+      <h2 id="h-contact" data-en="Let's talk">Vamos conversar</h2>
+      <p data-en="The quickest way to reach me is by email.">O jeito mais rápido de falar comigo é por e-mail.</p>
+      <a class="mail" href="mailto:cardosowilliam168@gmail.com">cardosowilliam168@gmail.com</a>
+      <div class="contact-links">
+        <a href="https://github.com/cardosowilliam168-lgtm">GitHub</a>
+        <a href="Portfolio_William_Cardoso.pdf" data-en="PDF portfolio">Portfólio em PDF</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">William Cardoso, 2026</div>
+</footer>
+
+<script>
+(function () {
+  // Language toggle: Portuguese lives in the markup, English in data-en.
+  var nodes = document.querySelectorAll("[data-en]");
+  nodes.forEach(function (el) { el.setAttribute("data-pt", el.innerHTML); });
+  var imgs = document.querySelectorAll("[data-en-alt]");
+  imgs.forEach(function (el) { el.setAttribute("data-pt-alt", el.getAttribute("alt")); });
+  var buttons = document.querySelectorAll(".lang button");
+
+  function setLang(lang) {
+    nodes.forEach(function (el) { el.innerHTML = el.getAttribute(lang === "en" ? "data-en" : "data-pt"); });
+    imgs.forEach(function (el) { el.setAttribute("alt", el.getAttribute(lang === "en" ? "data-en-alt" : "data-pt-alt")); });
+    buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === lang)); });
+    document.documentElement.lang = lang === "en" ? "en" : "pt-BR";
+    document.title = lang === "en" ? "William Cardoso | Portfolio" : "William Cardoso | Portfólio";
+    try { localStorage.setItem("wc-lang", lang); } catch (e) {}
+  }
+
+  buttons.forEach(function (b) { b.addEventListener("click", function () { setLang(b.dataset.lang); }); });
+
+  var start = "pt";
+  var q = new URLSearchParams(location.search).get("lang");
+  if (q === "en" || q === "pt") { start = q; }
+  else { try { start = localStorage.getItem("wc-lang") || "pt"; } catch (e) {} }
+  if (start === "en") setLang("en");
+
+  // One orchestrated moment: the ticket moves through the pipeline once.
+  var steps = document.querySelectorAll("#pipeline .step");
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce) { steps.forEach(function (s) { s.classList.add("done"); }); return; }
+  var i = 0;
+  function advance() {
+    if (i > 0) { steps[i - 1].classList.remove("active"); steps[i - 1].classList.add("done"); }
+    if (i < steps.length) { steps[i].classList.add("active"); i++; setTimeout(advance, 700); }
+  }
+  setTimeout(advance, 500);
+})();
+</script>
+</body>
+</html>
